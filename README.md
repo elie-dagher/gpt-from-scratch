@@ -23,3 +23,6 @@ Compute matrix multiplication of inputs and their weights. Then compute Mean Squ
 
 ## Linear Regression (Training) (`linear_regression_training.py`)
 Given X, our explanatory variables (inputs) we calculate a prediction with initial weights, with that prediction we determine the gradient by comparing our predicted distribution and the actual distribution, this will tell us which way to shift the weights so that the we represent the actual distribution. For example, input variable x may not impact the actual output y at all, the weight will be 0. But, if y is positively correlated 
+
+## Neural Network Neuron (`neuron.py`)
+The single neuron in the neural networks takes multiple variable inputs then computes/multiplies how much the inputs matter (weight) adds all of the inputs scores with respective bias then outputs the activated total as one number.
