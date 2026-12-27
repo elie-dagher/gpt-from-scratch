@@ -1,6 +1,6 @@
 # gpt-from-scratch
 
-## Gradient descent get_minimum.py
+## Gradient descent (`get_minimum.py`)
 Estimates the x that minimizes f(x) = x². Starts at `init` and takes `iterations` steps opposite to the derivative, with the step size scaled by the learning rate. In training, the function being minimized is the loss.
 
 ## Activation functions (`sigmoid_relu.py`)
@@ -12,5 +12,8 @@ Each neuron computes a score, `w * x + b`. An activation then transforms it.
 
 Without activations, stacked layers would collapse into a single straight line.
 
-## ('softmax.py')
+## (`softmax.py`)
 To decide which token is next, we create a probability distribution of scores/probabilities for all tokens. Subtract max value to prevent overflow for when inputs are large 
+
+## Cross Entropy (`loss.py`)
+When given predictions (probability distributions), we measure loss as how suprised the model is that the given input is the correct answer. If a high probability is given and its right, the loss is low. And if the correct answer was of low probability then the loss is higher. Meaning, lower loss the better with 0 being the perfect prediction.
