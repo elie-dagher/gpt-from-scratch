@@ -3,7 +3,6 @@ from numpy.typing import NDArray
 
 
 class Solution:
-
     def softmax(self, z: NDArray[np.float64]) -> NDArray[np.float64]:
 
         res = z.copy()

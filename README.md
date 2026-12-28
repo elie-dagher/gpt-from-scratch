@@ -12,7 +12,7 @@ Each neuron computes a score, `w * x + b`. An activation then transforms it.
 
 Without activations, stacked layers would collapse into a single straight line.
 
-## (`softmax.py`)
+## Softmax (`softmax.py`)
 To decide which token is next, we create a probability distribution of scores/probabilities for all tokens. Subtract max value to prevent overflow for when inputs are large 
 
 ## Cross Entropy (`loss.py`)
@@ -26,3 +26,6 @@ Given X, our explanatory variables (inputs) we calculate a prediction with initi
 
 ## Neural Network Neuron (`neuron.py`)
 The single neuron in the neural networks takes multiple variable inputs then computes/multiplies how much the inputs matter (weight) adds all of the inputs scores with respective bias then outputs the activated total as one number.
+
+## Back Propisiton (`backprop.py`)
+Calculate the loss with respect to bias, then the loss with respect to the weights. This portrays, which weights are contributing to loss the most. This will return a nx1 matrix where the weights furthest from 0 have precendence in which metric to blame for the error. Also, a sign will determine the direction to change the weights.  
