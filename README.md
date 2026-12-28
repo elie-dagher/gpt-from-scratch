@@ -28,4 +28,10 @@ Given X, our explanatory variables (inputs) we calculate a prediction with initi
 The single neuron in the neural networks takes multiple variable inputs then computes/multiplies how much the inputs matter (weight) adds all of the inputs scores with respective bias then outputs the activated total as one number.
 
 ## Back Propisiton (`backprop.py`)
-Calculate the loss with respect to bias, then the loss with respect to the weights. This portrays, which weights are contributing to loss the most. This will return a nx1 matrix where the weights furthest from 0 have precendence in which metric to blame for the error. Also, a sign will determine the direction to change the weights.  
+Calculate the loss with respect to bias, then the loss with respect to the weights. This portrays, which weights are contributing to loss the most. This will return a nx1 matrix where the weights furthest from 0 have precendence in which metric to blame for the error. Also, a sign will determine the direction to change the weights. For example, if a predicted 20% chance of Y being true is calculated, and Y is true. Then, what led to the error? Take that Z, then back propogate to the neuron's weights to determine the main culprit. 
+
+## Multi Layer Back Propisition (`multi_layer_backprop.py`)
+
+## Multi Layer Perceptron (`mlp.py`)
+
+## Weight Initialization (`weight_init.py`)
