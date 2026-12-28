@@ -5,11 +5,11 @@ from typing import List
 
 class Solution:
     def forward(self, x: NDArray[np.float64], weights: List[NDArray[np.float64]], biases: List[NDArray[np.float64]]) -> NDArray[np.float64]:
-        z = weights[0] @ x + biases[0]
-        h = np.maximum(0, z)
+        h = x
 
-        for i in range(1, len(weights)):
-            z = weights[i] @ h + biases[i]
-            h = np.maximum(0, z)
+        for i in range(len(weights)):
+            h = h @ weights[i] + biases[i]
+            if i < len(weights) - 1:
+                h = np.maximum(0, h)
 
         return np.round(h, 5)
