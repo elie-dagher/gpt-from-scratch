@@ -1,5 +1,7 @@
 # gpt-from-scratch
 
+When we are given inputs x, we pass through these inputs into thousands of different neurons. Neurons are activations, which all have their own respective weights and biases. Within a neuron we compute the dot product of input x and the weights (how much we think each x input matters when predicting output y). The dot product computes how much the point in space x (each characteristic of x) and point w (each weight) point in the same direction. With a larger numbers representing increasing success of matching the pattern. Every neuron takes the input of the previous set of neurons. A neuron is a function and outputs a single float which represents its success pattern matching. Then techniques can be used to express its confidence, by providing a probability distribution of the percent chance that is the output y is true. We then calculate its cost by squaring the distribution and its difference to the real answer and summing all costs. A lower number is better since there is little MSE, basically telling us how bad the weights and biases are when predicting a known value y. Average that accorrs  
+
 ## Gradient descent (`get_minimum.py`)
 Estimates the x that minimizes f(x) = x². Starts at `init` and takes `iterations` steps opposite to the derivative, with the step size scaled by the learning rate. In training, the function being minimized is the loss.
 
@@ -35,3 +37,16 @@ Calculate the loss with respect to bias, then the loss with respect to the weigh
 ## Multi Layer Perceptron (`mlp.py`)
 
 ## Weight Initialization (`weight_init.py`)
+
+## Pytorch Basics (`pytorch_basics.py`)
+
+## Normalization (`normalization.py`)
+
+## Batch Normalization (`batch_normalization.py`)
+
+## RMS Normalization (`rms_normalization.py`)
+
+## Training Loop (`training_loop.py`)
+
+
+
